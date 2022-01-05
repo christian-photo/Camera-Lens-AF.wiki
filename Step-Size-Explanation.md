@@ -30,7 +30,7 @@ Step Size 8:
 
 ---
 
-![Image wasn't able to load](https://ibb.co/C0YPpnR)
+![Image couldn't load](https://i.ibb.co/ZTF2Rhq/Step-Size-Explanation.png)
 
 ### Mix your own step size!
 First, to use your mixed step size, you have to switch the toggle button to on.
