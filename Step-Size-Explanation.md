@@ -33,9 +33,9 @@ Step Size 8:
 ![Image couldn't load](https://i.ibb.co/ZTF2Rhq/Step-Size-Explanation.png)
 
 ### Mix your own step size!
-First, to use your mixed step size, you have to switch the toggle button to on.
-1 big step equals Step Size 6 and 1 small step equals Step Size 1.
-If you set one value to 0, it will be ignored
+First, to use your mixed step size, you have to switch the toggle button to on.  
+1 big step equals Step Size 6 and 1 small step equals Step Size 1.  
+If you set one value to 0, it will be ignored  
 
-If you set the combobox to +, the small steps will be "added" on top of the big steps. That means, that the step goes in to the same direction as the big step.
+If you set the combobox to +, the small steps will be "added" on top of the big steps. That means, that the step goes in to the same direction as the big step.  
 If you set the combobox to -, the small steps will be "subtracted" from the big steps. That means, that the step goes in to the opposite direction as the big step.
