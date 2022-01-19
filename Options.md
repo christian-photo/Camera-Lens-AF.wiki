@@ -6,4 +6,8 @@ A further explanation to the step sizes can be found [here](https://github.com/r
 
 
 ## Exposure time
-You can set the exposure time to any value, as long as NINA can detect stars. I found 5 seconds as the sweet spot, as autofocus doesn't take too long then, but NINA is able to detect plenty of stars. You may want to adjust your stretch factor then.
+You can set the exposure time to any value, as long as NINA can detect stars. I found 5 seconds as the sweet spot, as autofocus doesn't take too long then, but NINA is able to detect plenty of stars. You may want to adjust your stretch factor then.    
+
+The Reset Auto focus is running button is useful, when the validation says "Autofocus already running", but there isn't any Autofocus running. When you click it, it will reset the Autofocus state and the validation error will be gone  
+
+![Image couldn't load...](https://i.ibb.co/m93Zs94/Screenshot-2022-01-19-141836.png)
